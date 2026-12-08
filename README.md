@@ -1,4 +1,25 @@
-# CarnetAppAndro
+# Carnet de dépenses étudiant (Ariary)
+
+Auteur : FANOMEZANIRINA Elyah Mickaël
+
+Application Android hors ligne pour noter ses entrées et ses dépenses en Ariary et voir son solde.
+
+## Captures d'écran
+
+| Accueil sans transaction | Accueil avec transactions | Nouvelle transaction |
+|---|---|---|
+| ![](docs/accueil_vide.png) | ![](docs/accueil.png) | ![](docs/formulaire.png) |
+
+## Technologies
+
+Kotlin, Jetpack Compose (Material 3), architecture MVVM, Hilt, Room.
+
+## Architecture
+
+- data : entité, DAO, base Room et repository
+- di : module Hilt
+- ui : écran d'accueil, formulaire et ViewModel (les calculs sont faits dans le ViewModel)
+- util : formatage des montants et des dates
 
 ## Navigation Compose
 
